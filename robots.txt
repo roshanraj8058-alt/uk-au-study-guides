@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the sitemap line once the Pages URL is known:
+# Sitemap: https://<account>.github.io/<repo>/sitemap.xml
